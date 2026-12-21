@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - DevPDF - PDF Scanner & Editor</title>
+    <title>Privacy Policy - DevPDF - PDF Scanner &amp; Editor</title>
     <style>
         :root {
             --primary: #0f172a;
@@ -219,6 +219,12 @@
             border-color: #fde68a;
         }
 
+        .tag.picker {
+            background: #dcfce7;
+            color: #166534;
+            border-color: #bbf7d0;
+        }
+
         .footer {
             text-align: center;
             padding-top: 40px;
@@ -323,7 +329,7 @@
     <div class="container">
         <header>
             <h1>Privacy Policy</h1>
-            <div class="last-updated">Last Revised: March 5, 2026</div>
+            <div class="last-updated">Last Revised: December 21, 2026</div>
         </header>
 
         <div class="content">
@@ -332,23 +338,22 @@
             <section>
                 <h2>1. Introduction</h2>
                 <p>
-                    <strong>DevPDF - PDF Scanner & Editor</strong> ("we," "us," "our," or "the App") is committed to
-                    protecting your privacy. This Privacy Policy explains how our application collects, uses, discloses,
-                    and safeguards your information when you use our mobile application. Please read this policy
-                    carefully. By downloading, accessing, or using DevPDF, you agree to the collection and use of
-                    information in accordance with this policy.
+                    <strong>DevPDF - PDF Scanner &amp; Editor</strong> ("we," "us," "our," or "the App") is committed to
+                    protecting your privacy. This Privacy Policy explains how our application handles, collects, uses,
+                    discloses, and safeguards information when you use our mobile application. Please read this policy
+                    carefully. By downloading, accessing, or using DevPDF, you agree to the practices described in this
+                    policy.
                 </p>
                 <p>
                     The core philosophy of our App is <strong>Privacy by Design</strong>. We are a utility application
-                    that processes your documents directly on your device. Your PDFs, images, and scanned documents are
-                    <strong>never uploaded to any external server</strong>.
+                    that processes your documents directly on your device. Your PDFs, images, signatures, and scanned
+                    documents are <strong>never uploaded to any external server operated by us</strong>.
                 </p>
 
                 <div class="privacy-highlight">
                     <strong>Local Processing Guarantee:</strong> All document processing — including editing, merging,
-                    splitting, scanning, OCR, watermarking, and converting — happens entirely offline on your own
-                    device.
-                    We never access, read, upload, or store the content of your documents.
+                    splitting, scanning, OCR, watermarking, and converting — happens on your own device.
+                    We never access, read, upload, or store the content of your documents on our servers.
                 </div>
             </section>
 
@@ -357,49 +362,55 @@
                 <h2>2. Information We Collect</h2>
                 <div class="card">
                     <h3>A. Personal Data</h3>
-                    <p>We do <strong>not</strong> directly collect personally identifiable information (PII) such as:
+                    <p>We do <strong>not</strong> create user accounts or directly collect personally identifiable
+                        information (PII) such as:
                     </p>
                     <ul>
                         <li>Names, email addresses, or phone numbers.</li>
                         <li>Account credentials or login information.</li>
-                        <li>Location data (GPS or IP-based).</li>
-                        <li>The content of your PDF files, images, or scanned documents.</li>
+                        <li>Precise GPS location data.</li>
+                        <li>The content of your PDF files, images, signatures, or scanned documents.</li>
                     </ul>
 
-                    <h3>B. Usage Data & Analytics</h3>
-                    <p>We do <strong>not</strong> track your usage behavior, screen views, or interaction history within
-                        the App. We do not use any first-party analytics services like Google Analytics or Firebase
-                        Analytics.</p>
+                    <h3>B. First-Party Usage Data &amp; Analytics</h3>
+                    <p>We do <strong>not</strong> operate any backend servers to track your reading habits, document
+                        history, or screen views, and we do not integrate Google Analytics or Firebase Analytics.</p>
 
-                    <h3>C. Information Collected by Third-Party Advertising</h3>
-                    <p>Our App displays advertisements through <strong>Google AdMob</strong>, a third-party advertising
-                        service provided by Google LLC. When ads are displayed, Google AdMob may automatically collect
-                        certain information, including:</p>
+                    <h3>C. Information Collected by Third-Party Advertising &amp; On-Device SDKs</h3>
+                    <p>Our App displays advertisements through <strong>Google AdMob</strong> (and manages consent via
+                        Google's <strong>User Messaging Platform (UMP)</strong>), provided by Google LLC. When consent
+                        requirements are satisfied and ads are initialized or displayed, Google AdMob may automatically
+                        collect or receive certain technical information, including:</p>
                     <ul>
-                        <li><strong>Device Information:</strong> Device type, model, operating system version, unique
-                            device identifiers (such as the Android Advertising ID), screen size, and language
-                            settings.</li>
-                        <li><strong>Network Information:</strong> IP address, mobile carrier, and network connection
-                            type.
-                        </li>
-                        <li><strong>Ad Interaction Data:</strong> Information about ads shown to you and your
-                            interaction
-                            with them (impressions, clicks, and ad performance metrics).</li>
+                        <li><strong>Device &amp; Advertising Identifiers:</strong> Device type, model, operating system
+                            version, screen size, language settings, and device identifiers such as the <strong>Android
+                                Advertising ID (AAID)</strong> (and Privacy Sandbox AdServices signals on supported
+                            Android versions).</li>
+                        <li><strong>Network &amp; Approximate Location Information:</strong> IP address (which may be
+                            used to infer coarse/approximate location such as city or country), mobile carrier, and
+                            network connection type.</li>
+                        <li><strong>Ad Interaction &amp; Diagnostic Data:</strong> Information about consent status, ads
+                            shown to you, impressions, clicks, crash/performance diagnostics, and ad performance
+                            metrics.</li>
                     </ul>
+                    <p>Additionally, <strong>Google ML Kit</strong> (used for on-device Document Scanning and OCR Text
+                        Recognition) may send anonymized SDK diagnostic and usage telemetry (such as model download or
+                        API performance metrics, never your document images or extracted text) to Google as part of its
+                        on-device library operation.</p>
 
                     <div class="info-highlight">
-                        <strong>Important:</strong> The data collected by Google AdMob is governed by Google's own
-                        privacy policies. We do not control this data collection and do not have access to the personal
-                        data Google collects through its advertising services.
+                        <strong>Important:</strong> Data processed by Google AdMob, Google UMP, and Google ML Kit is
+                        governed by Google's own privacy policies. We do not control or have direct access to data
+                        collected independently by Google through its SDKs.
                     </div>
 
-                    <p>For more information on how Google uses your data, please review:</p>
+                    <p>For more information on how Google uses data, please review:</p>
                     <ul>
                         <li><a href="https://policies.google.com/privacy" target="_blank">Google Privacy
                                 Policy</a></li>
                         <li><a href="https://policies.google.com/technologies/ads" target="_blank">How Google Uses
                                 Information from Sites or Apps That Use Our Services</a></li>
-                        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob &
+                        <li><a href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob &amp;
                                 AdSense Data Collection</a></li>
                     </ul>
                 </div>
@@ -407,89 +418,104 @@
 
             <!-- SECTION 3: How We Use Information -->
             <section>
-                <h2>3. How We Use Information</h2>
-                <p>The limited information that is processed in connection with our App is used solely for the following
-                    purposes:</p>
+                <h2>3. How Information Is Used</h2>
+                <p>Information processed in connection with our App is used solely for the following purposes:</p>
                 <ul>
-                    <li><strong>Providing Core Functionality:</strong> Processing your documents on-device to deliver
-                        the
-                        PDF tools you use (edit, merge, split, scan, OCR, convert, etc.).</li>
-                    <li><strong>Displaying Advertisements:</strong> Serving non-intrusive interstitial ads between tool
-                        operations through Google AdMob to support free access to the App.</li>
-                    <li><strong>App Improvement:</strong> If we receive crash reports through the Google Play Console
-                        (opt-in at device level by the user), we use anonymized crash data to fix bugs.</li>
+                    <li><strong>Providing Core Functionality:</strong> Processing your documents locally on-device to
+                        deliver PDF viewing, editing, merging, splitting, scanning, OCR, watermarking, and conversion
+                        tools.</li>
+                    <li><strong>Consent Management &amp; Advertising:</strong> Obtaining required regional ad consent (via
+                        Google UMP) and serving interstitial advertisements through Google AdMob to keep the App free.
+                    </li>
+                    <li><strong>Stability &amp; Diagnostics:</strong> Receiving anonymized OS/Play Console crash reports
+                        (when enabled by the user at the device level) and SDK diagnostics to maintain compatibility and
+                        fix bugs.</li>
                 </ul>
-                <p>We do <strong>not</strong> sell, rent, lease, or trade your personal information to any third party
-                    for marketing or commercial purposes.</p>
+                <p>We do <strong>not</strong> sell, rent, lease, or trade your personal information.</p>
             </section>
 
             <!-- SECTION 4: Advertising -->
             <section>
-                <h2>4. Advertising</h2>
-                <p>Our App uses <strong>Google AdMob</strong> to display interstitial advertisements. These ads are
-                    shown after certain tool operations are completed (e.g., after merging, converting, or editing a
-                    PDF), before the success result screen. Ads are designed to be non-blocking — you can always dismiss
-                    or close them.</p>
+                <h2>4. Advertising &amp; Consent Management</h2>
+                <p>Our App uses <strong>Google AdMob</strong> to display interstitial advertisements during navigation
+                    and after tool actions (for example, after merging, converting, editing, or scanning a PDF, or when
+                    opening saved output views). Ads are non-blocking — if no ad is loaded or network is unavailable,
+                    the App proceeds immediately.</p>
 
-                <h3>How Ads Work in Our App</h3>
+                <h3>Consent First (Google User Messaging Platform)</h3>
                 <ul>
-                    <li>Ads appear <strong>only after a tool operation completes</strong>, never during your workflow.
-                    </li>
-                    <li>If an ad fails to load (e.g., due to poor network), the App proceeds normally without any
-                        interruption.</li>
-                    <li>Static image ads can be dismissed immediately; video ads can be skipped after a maximum of 5
-                        seconds (controlled by Google's policies).</li>
+                    <li>Before initializing Google AdMob or requesting ads on a fresh install, the App checks regional
+                        consent status using the <strong>Google User Messaging Platform (UMP)</strong> SDK.</li>
+                    <li>Users in applicable regions (such as the EEA, UK, and Switzerland) are shown a consent dialog
+                        before personalized or non-personalized ads are requested.</li>
+                    <li>Where regionally required, you can review or update your consent preferences at any time inside
+                        the App under <strong>Settings → Ad Privacy Options</strong>.</li>
                 </ul>
 
-                <h3>Advertising Identifiers</h3>
+                <h3>Advertising Identifiers (AAID)</h3>
                 <p>Google AdMob uses the <strong>Android Advertising ID (AAID)</strong> — a user-resettable identifier
-                    provided by the Android operating system — to serve relevant ads. You can reset or opt out of
-                    personalized advertising at any time:</p>
+                    provided by Android — to serve and measure ads. You can reset, delete, or opt out of personalized
+                    advertising at any time on your device:</p>
                 <ul>
                     <li>Go to your device <strong>Settings → Google → Ads</strong></li>
-                    <li>Toggle <strong>"Opt out of Ads Personalization"</strong> (or "Delete advertising ID" on Android
-                        13+)</li>
+                    <li>Select <strong>"Opt out of Ads Personalization"</strong>, <strong>"Reset advertising ID"</strong>,
+                        or <strong>"Delete advertising ID"</strong> (on Android 13+)</li>
                 </ul>
 
                 <div class="info-highlight">
-                    <strong>Your Control:</strong> If you opt out of personalized ads, you will still see ads, but they
-                    will be generic (non-targeted) and not based on your interests or behavior.
+                    <strong>Your Control:</strong> If you decline personalized ads or reset/delete your Advertising ID,
+                    you may still see non-personalized (contextual) ads that are not based on cross-app behavioral
+                    profiling.
                 </div>
             </section>
 
             <!-- SECTION 5: Permissions -->
             <section>
-                <h2>5. Permissions & Device Access</h2>
-                <p>To function as a comprehensive PDF toolkit, the App requires specific system permissions. We request
-                    only what is strictly necessary for each feature.</p>
+                <h2>5. Permissions &amp; Device Access</h2>
+                <p>We follow data minimization and use Android's privacy-preserving system pickers wherever possible so
+                    we only request permissions strictly needed for each feature.</p>
 
                 <div class="permission-item">
                     <div class="permission-header">
-                        <span>Camera Access</span>
-                        <span class="tag critical">CAMERA</span>
+                        <span>System Photo &amp; Document Pickers (No Broad Gallery Permission)</span>
+                        <span class="tag picker">Android Photo Picker / SAF</span>
                     </div>
-                    <p><strong>Why we need it:</strong> Required for the Document Scanner feature to capture images of
-                        physical documents directly from your camera.</p>
-                    <p><strong>What we do with it:</strong></p>
+                    <p><strong>Why we use them:</strong> For Image-to-PDF conversion, image watermarks, gallery
+                        signatures, and opening PDF documents without requesting broad storage or gallery access.</p>
+                    <p><strong>What the App accesses:</strong></p>
                     <ul>
-                        <li>Capture images for the document scanning functionality.</li>
-                        <li>Images are processed entirely on-device and are never uploaded to any server.</li>
-                        <li>You can choose to deny this permission and still use all other features of the app.</li>
+                        <li>We do <strong>not</strong> request <code>READ_MEDIA_IMAGES</code> or
+                            <code>READ_MEDIA_VIDEO</code>.</li>
+                        <li>The App receives temporary, user-granted access <strong>only to the specific photos or
+                                files you explicitly select</strong> inside Android's system picker.</li>
+                        <li>Selected images and documents are processed locally on your device.</li>
                     </ul>
                 </div>
 
                 <div class="permission-item">
                     <div class="permission-header">
-                        <span>Storage Access</span>
-                        <span class="tag">WRITE_EXTERNAL_STORAGE</span>
+                        <span>Camera Access (Optional)</span>
+                        <span class="tag critical">CAMERA</span>
                     </div>
-                    <p><strong>Why we need it:</strong> Required on devices running Android 9 (API 28) and below to read
-                        and save PDF files to your device storage.</p>
+                    <p><strong>Why we need it:</strong> Requested only when you choose to take a photo of a handwritten
+                        signature in the PDF Editor or use camera-based document capture.</p>
                     <p><strong>What we do with it:</strong></p>
                     <ul>
-                        <li>Read PDF files that you select for editing or viewing.</li>
-                        <li>Save edited or converted PDF files to your chosen location.</li>
+                        <li>Captures photos you initiate inside the signature or scan workflow.</li>
+                        <li>Captured images are processed on-device and are never uploaded to any server.</li>
+                        <li>You can deny this permission and still use all non-camera PDF tools normally.</li>
                     </ul>
+                </div>
+
+                <div class="permission-item">
+                    <div class="permission-header">
+                        <span>Legacy Storage Access (Android 10 &amp; Below Only)</span>
+                        <span class="tag">WRITE_EXTERNAL_STORAGE (maxSdkVersion 29)</span>
+                    </div>
+                    <p><strong>Why we need it:</strong> Declared only for devices running <strong>Android 10 (API 29)
+                            and below</strong> to save exported PDFs and images to storage. On Android 11 (API 30) and
+                        higher, this permission is not requested or granted; the App uses Scoped Storage (MediaStore)
+                        and app-specific storage instead.</p>
                 </div>
 
                 <div class="permission-item">
@@ -497,76 +523,68 @@
                         <span>Internet Access</span>
                         <span class="tag">INTERNET</span>
                     </div>
-                    <p><strong>Why we need it:</strong> Required for two purposes:</p>
+                    <p><strong>Why we need it:</strong> Used solely for:</p>
                     <ul>
-                        <li><strong>Google ML Kit:</strong> One-time download of on-device machine learning models for
-                            the document scanning feature.</li>
-                        <li><strong>Google AdMob:</strong> Loading and displaying advertisements within the App.</li>
+                        <li><strong>Google User Messaging Platform (UMP):</strong> Checking regional ad consent status
+                            and displaying the consent form when required.</li>
+                        <li><strong>Google AdMob:</strong> Loading and displaying advertisements after consent checks.
+                        </li>
+                        <li><strong>Google ML Kit:</strong> Downloading on-device machine learning models (when not
+                            already cached by Google Play Services) for Document Scanner and multi-script OCR.</li>
                     </ul>
-                    <p>We do <strong>not</strong> upload any of your documents, images, or personal data over the
-                        internet.</p>
+                    <p>We do <strong>not</strong> upload your PDF files, images, or signatures over the internet.</p>
                 </div>
 
                 <div class="permission-item">
                     <div class="permission-header">
-                        <span>Photo Gallery Access</span>
-                        <span class="tag">READ_MEDIA_IMAGES</span>
+                        <span>Network State &amp; Advertising ID</span>
+                        <span class="tag ads">ACCESS_NETWORK_STATE / AD_ID</span>
                     </div>
-                    <p><strong>Why we need it:</strong> Required on Android 13+ devices to access your photo gallery for
-                        the "Image to PDF" conversion feature.</p>
-                    <p><strong>What we do with it:</strong></p>
-                    <ul>
-                        <li>Access images you specifically select to convert into PDF documents.</li>
-                        <li>We only access the images you choose — we do not scan or access your entire gallery.</li>
-                        <li>Selected images are processed entirely on-device and are never uploaded anywhere.</li>
-                    </ul>
-                </div>
-
-                <div class="permission-item">
-                    <div class="permission-header">
-                        <span>Network State</span>
-                        <span class="tag">ACCESS_NETWORK_STATE</span>
-                    </div>
-                    <p><strong>Why we need it:</strong> Used by the Google AdMob SDK to detect network availability
-                        before attempting to load advertisements. This permission does not grant access to any personal
-                        data.</p>
+                    <p><strong>Why they are included:</strong> Automatically included by the Google Mobile Ads (AdMob)
+                        and UMP SDKs to check network connectivity, query Advertising ID (when permitted by OS settings
+                        and consent), measure ad delivery, and support Android Privacy Sandbox AdServices APIs.</p>
                 </div>
             </section>
 
             <!-- SECTION 6: Permissions NOT Requested -->
             <section>
                 <h2>6. Permissions We Do NOT Request</h2>
-                <p>To ensure maximum privacy, our App explicitly avoids requesting sensitive permissions that are not
-                    critical to PDF management:</p>
+                <p>To ensure maximum privacy, our App explicitly avoids requesting intrusive permissions:</p>
                 <ul>
+                    <li>❌ <strong>No Photo/Video Library Scan (<code>READ_MEDIA_IMAGES</code> /
+                            <code>READ_MEDIA_VIDEO</code>):</strong> Replaced with the privacy-preserving Android Photo
+                        Picker.</li>
+                    <li>❌ <strong>No All-Files Access (<code>MANAGE_EXTERNAL_STORAGE</code>):</strong> We do not
+                        request broad access to scan your device storage.</li>
                     <li>❌ <strong>No Microphone Access:</strong> We do not record audio.</li>
                     <li>❌ <strong>No Contacts Access:</strong> We do not read your address book.</li>
-                    <li>❌ <strong>No Location Access:</strong> We do not track your physical location.</li>
-                    <li>❌ <strong>No Phone State Access:</strong> We do not access your call logs or phone number.</li>
-                    <li>❌ <strong>No Background Data Access:</strong> We do not access or process data when the App is
-                        closed.</li>
+                    <li>❌ <strong>No Precise Location (GPS):</strong> We do not request location permissions.</li>
+                    <li>❌ <strong>No Phone State / Call Logs Access:</strong> We do not access phone numbers or call
+                        logs.</li>
+                    <li>❌ <strong>No Background File Scanning:</strong> We do not access your documents in the
+                        background when the App is closed.</li>
                 </ul>
             </section>
 
             <!-- SECTION 7: Third-Party Libraries -->
             <section>
-                <h2>7. Third-Party Libraries & Services</h2>
-                <p>We utilize the following libraries and services. On-device libraries do not transmit any data.
-                    Network
-                    services are clearly marked.</p>
+                <h2>7. Third-Party Libraries &amp; Services</h2>
+                <p>We utilize the following libraries and services. On-device processing libraries do not transmit your
+                    documents over the network.</p>
 
                 <table>
                     <thead>
                         <tr>
                             <th>Library / Service</th>
                             <th>Purpose</th>
-                            <th>Network</th>
+                            <th>Network Behavior</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
                             <td><strong>PDFBox-Android</strong></td>
-                            <td>PDF generation, modification, merging, splitting, watermarking, OCR text overlay</td>
+                            <td>PDF generation, merging, splitting, locking/unlocking, watermarking, OCR text overlay
+                            </td>
                             <td>❌ Offline</td>
                         </tr>
                         <tr>
@@ -576,70 +594,69 @@
                         </tr>
                         <tr>
                             <td><strong>Glide</strong></td>
-                            <td>Efficient image loading and caching within the app</td>
+                            <td>Local image decoding and thumbnail caching</td>
                             <td>❌ Offline</td>
                         </tr>
                         <tr>
                             <td><strong>uCrop</strong></td>
-                            <td>Image cropping before conversion to PDF</td>
+                            <td>On-device image and signature cropping</td>
                             <td>❌ Offline</td>
                         </tr>
                         <tr>
                             <td><strong>ZXing</strong></td>
-                            <td>QR code generation</td>
+                            <td>On-device QR code generation</td>
                             <td>❌ Offline</td>
                         </tr>
                         <tr>
                             <td><strong>OpenCV</strong></td>
-                            <td>Signature processing and image enhancement</td>
+                            <td>On-device signature background removal and image enhancement</td>
                             <td>❌ Offline</td>
                         </tr>
                         <tr>
-                            <td><strong>CameraX</strong></td>
-                            <td>Camera functionality for document scanning</td>
-                            <td>❌ Offline</td>
+                            <td><strong>Google ML Kit (Document Scanner &amp; Text Recognition v2)</strong></td>
+                            <td>On-device document scanning and multi-script OCR text recognition</td>
+                            <td>✅ Model download &amp; anonymized SDK diagnostics; documents stay on-device</td>
                         </tr>
                         <tr>
-                            <td><strong>Google ML Kit</strong></td>
-                            <td>Document scanning, OCR text recognition</td>
-                            <td>✅ Initial model download only; all processing is on-device</td>
-                        </tr>
-                        <tr>
-                            <td><strong>Google AdMob</strong></td>
-                            <td>Displaying interstitial advertisements</td>
-                            <td>✅ Requires network to load ads</td>
+                            <td><strong>Google AdMob &amp; Google UMP SDK</strong></td>
+                            <td>GDPR/regional consent management and displaying interstitial advertisements</td>
+                            <td>✅ Requires network for consent status and ad loading</td>
                         </tr>
                     </tbody>
                 </table>
 
                 <h3>Google ML Kit</h3>
-                <p>We use Google's ML Kit for document scanning and text recognition (OCR). This service downloads
-                    machine learning models to your device and processes all documents <strong>on-device</strong> — your
-                    documents are never sent to Google's servers for processing. See <a
-                        href="https://developers.google.com/ml-kit/vision/doc-scanner" target="_blank">Google ML Kit
-                        Documentation</a>.</p>
+                <p>We use Google's ML Kit Document Scanner and Text Recognition v2 (Latin, Devanagari, Chinese, Japanese,
+                    and Korean). Document images and recognized text are processed <strong>on-device</strong> — your
+                    documents and extracted text are never sent to Google's servers for OCR or scanning. Google Play
+                    Services / ML Kit may use network access for initial model delivery and anonymized SDK performance
+                    diagnostics. See <a href="https://developers.google.com/ml-kit/vision/doc-scanner"
+                        target="_blank">Google ML Kit Documentation</a>.</p>
 
-                <h3>Google AdMob</h3>
-                <p>We use Google AdMob to serve interstitial advertisements. Google AdMob is operated by Google LLC and
-                    may collect data as described in Section 2C and Section 4 of this policy. See <a
+                <h3>Google AdMob &amp; User Messaging Platform (UMP)</h3>
+                <p>We use Google AdMob and Google UMP to manage ad consent and serve interstitial advertisements. Google
+                    LLC may collect and process data as described in Section 2C and Section 4 of this policy. See <a
                         href="https://support.google.com/admob/answer/6128543" target="_blank">Google AdMob Data
                         Disclosure</a>.</p>
             </section>
 
             <!-- SECTION 8: Data Security -->
             <section>
-                <h2>8. Data Security</h2>
-                <p>We take the security of your data seriously. Since we do not transmit your personal documents or
-                    files to any server, your documents are as secure as your device itself.</p>
+                <h2>8. Data Security &amp; Local Backups</h2>
+                <p>We take the security of your documents seriously. Because we do not operate servers or store your
+                    files remotely, your documents remain under your physical control on your device:</p>
                 <ul>
-                    <li>All PDF processing occurs locally in sandboxed memory and temporary files that are automatically
-                        cleaned up after each operation.</li>
-                    <li>There is no "backend database" or "user accounts" for this App that can be breached, as we do
-                        not maintain any.</li>
-                    <li>We recommend keeping your device OS updated and using device-level security (PIN, pattern, or
-                        biometrics) to protect your local data.</li>
+                    <li>All PDF processing occurs locally inside Android's application sandbox and temporary cache
+                        directories that are automatically cleaned up.</li>
+                    <li>Cross-app file sharing uses Android's scoped <code>FileProvider</code> with temporary per-URI
+                        read permissions only.</li>
+                    <li><strong>Cloud Backup Restrictions:</strong> Android Auto Backup is explicitly restricted in our
+                        app configuration so that saved signatures, local document annotations, and personal files are
+                        <strong>excluded</strong> from Google Drive cloud backup — only lightweight UI settings (such
+                        as theme preference and onboarding status) may be backed up by the OS.</li>
+                    <li>There are no developer user accounts or cloud document databases that can be breached.</li>
                 </ul>
-                <p>For data processed by Google through AdMob, Google employs industry-standard security measures as
+                <p>For data processed by Google through AdMob/UMP, Google applies industry-standard security controls as
                     described in the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy
                         Policy</a>.</p>
             </section>
@@ -647,17 +664,16 @@
             <!-- SECTION 9: Data Retention -->
             <section>
                 <h2>9. Data Retention</h2>
-                <p>Since we do not collect or store your personal data on any server, there is no data retention period
-                    applicable from our side. Specifically:</p>
+                <p>Since we do not collect or store your personal documents on any developer server, we do not retain your
+                    data remotely:</p>
                 <ul>
-                    <li><strong>Documents & Files:</strong> All files remain on your device under your control. We do
-                        not
-                        retain copies of any documents you process.</li>
-                    <li><strong>Temporary Files:</strong> Temporary files created during PDF operations are
-                        automatically
-                        deleted after each operation or when the App is restarted.</li>
-                    <li><strong>Ad-Related Data:</strong> Any data collected by Google AdMob is retained according to
-                        Google's data retention policies. Please refer to <a
+                    <li><strong>Documents &amp; Signatures:</strong> Exported PDFs/images and locally saved signatures
+                        stay on your device until you delete them or uninstall the App.</li>
+                    <li><strong>Temporary Files:</strong> Temporary working files created during editing, cropping, or
+                        conversion are cleaned up automatically and can also be cleared anytime via <strong>Settings →
+                            Clear Cache</strong>.</li>
+                    <li><strong>Ad-Related Data:</strong> Data processed by Google AdMob is retained according to
+                        Google's retention policies. Please refer to <a
                             href="https://policies.google.com/technologies/retention" target="_blank">Google's Data
                             Retention Policy</a>.</li>
                 </ul>
@@ -665,71 +681,63 @@
 
             <!-- SECTION 10: GDPR -->
             <section>
-                <h2>10. Your Rights Under GDPR (European Economic Area)</h2>
-                <p>If you are a resident of the European Economic Area (EEA), you are afforded certain rights under the
-                    <strong>General Data Protection Regulation (GDPR)</strong>. Even though our App does not directly
-                    collect personal data, our use of Google AdMob means that Google, as a data processor, may process
-                    certain data as described in Section 2C.
-                </p>
+                <h2>10. Your Rights Under GDPR (European Economic Area &amp; UK)</h2>
+                <p>If you are a resident of the European Economic Area (EEA), the United Kingdom, or Switzerland, you have
+                    specific rights under the <strong>General Data Protection Regulation (GDPR)</strong> and UK GDPR.
+                    While we do not directly store personal data on our own servers, Google AdMob processes limited
+                    advertising and device data as described in Section 2C.</p>
 
                 <h3>Legal Basis for Processing</h3>
-                <p>The legal basis for any data processing conducted by Google AdMob in connection with our App is:</p>
+                <p>The legal basis for advertising-related data processing conducted through Google AdMob in our App is:
+                </p>
                 <ul>
-                    <li><strong>Consent:</strong> Where required, Google AdMob will present a consent dialog (via the
-                        Google User Messaging Platform) before collecting data for personalized advertising.</li>
-                    <li><strong>Legitimate Interest:</strong> For non-personalized ads that do not require personal data
-                        profiling.</li>
+                    <li><strong>Consent:</strong> Before requesting ads in EEA/UK/Switzerland regions, the App presents
+                        a consent dialog via the <strong>Google User Messaging Platform (UMP)</strong> so you can
+                        choose your consent preferences.</li>
+                    <li><strong>Legitimate Interest (where applicable &amp; permitted):</strong> Essential technical
+                        operations such as fraud prevention, frequency capping, and basic ad delivery diagnostics where
+                        allowed under applicable consent frameworks.</li>
                 </ul>
 
                 <h3>Your GDPR Rights</h3>
-                <p>Under the GDPR, you have the following rights:</p>
                 <ul>
-                    <li><strong>Right of Access:</strong> You have the right to request information about the data
-                        processed in relation to your use of the App.</li>
-                    <li><strong>Right to Rectification:</strong> You have the right to request correction of inaccurate
-                        personal data.</li>
-                    <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> You may request deletion of
-                        personal
-                        data. Since we do not store personal data, this right primarily applies to data held by Google.
-                        You can manage Google's data about you at <a href="https://myaccount.google.com/privacy"
-                            target="_blank">Google Privacy Dashboard</a>.</li>
-                    <li><strong>Right to Restrict Processing:</strong> You may request restriction of processing of your
-                        personal data.</li>
-                    <li><strong>Right to Data Portability:</strong> You have the right to receive your personal data in
-                        a
-                        structured, commonly used, and machine-readable format.</li>
-                    <li><strong>Right to Object:</strong> You may object to the processing of your personal data,
-                        including opting out of personalized advertising.</li>
-                    <li><strong>Right to Withdraw Consent:</strong> Where processing is based on consent, you may
-                        withdraw it at any time without affecting the lawfulness of processing based on consent before
-                        its withdrawal.</li>
+                    <li><strong>Right of Access:</strong> Request information about data processed in connection with
+                        your use of the App.</li>
+                    <li><strong>Right to Rectification:</strong> Request correction of inaccurate personal data.</li>
+                    <li><strong>Right to Erasure ("Right to be Forgotten"):</strong> Request deletion of personal
+                        data held by Google via <a href="https://myaccount.google.com/privacy" target="_blank">Google
+                            Privacy Dashboard</a>, or clear local app data/signatures directly on your device.</li>
+                    <li><strong>Right to Restrict Processing &amp; Object:</strong> Object to personalized advertising
+                        or limit processing via our consent dialog.</li>
+                    <li><strong>Right to Data Portability:</strong> Request portable copies of data held by applicable
+                        service providers.</li>
+                    <li><strong>Right to Withdraw Consent:</strong> You may withdraw or modify your ad consent at any
+                        time.</li>
                 </ul>
 
                 <h3>How to Exercise Your Rights</h3>
                 <ul>
-                    <li><strong>Opt out of personalized ads:</strong> Go to Settings → Google → Ads → "Opt out of Ads
-                        Personalization" on your device.</li>
-                    <li><strong>Reset Advertising ID:</strong> Go to Settings → Google → Ads → "Reset advertising ID".
-                    </li>
-                    <li><strong>Delete Advertising ID:</strong> On Android 13+, go to Settings → Google → Ads → "Delete
-                        advertising ID".</li>
-                    <li><strong>Manage Google data:</strong> Visit <a href="https://myaccount.google.com"
-                            target="_blank">Google My Account</a> to review and manage data that Google has collected.
-                    </li>
-                    <li><strong>Contact us:</strong> For any GDPR-related requests, please email us at <a
+                    <li><strong>In-App Privacy Options (EEA/UK/Switzerland):</strong> Open <strong>Settings → Ad
+                            Privacy Options</strong> inside the App to reopen the UMP consent form and change or
+                        withdraw consent at any time.</li>
+                    <li><strong>Device Ad Controls:</strong> Go to Android <strong>Settings → Google → Ads</strong> to
+                        opt out of personalized ads or reset/delete your Advertising ID.</li>
+                    <li><strong>Manage Google Data:</strong> Visit <a href="https://myaccount.google.com"
+                            target="_blank">Google My Account</a> to review and manage Google data.</li>
+                    <li><strong>Contact Us:</strong> Email privacy requests to <a
                             href="mailto:contact.krishna.apps@gmail.com">contact.krishna.apps@gmail.com</a>.</li>
                 </ul>
 
                 <div class="info-highlight">
-                    <strong>Data Protection Officer:</strong> Given the minimal scope of data processing in our App, we
-                    have not appointed a dedicated Data Protection Officer. For all privacy-related inquiries, please
-                    contact us at <a href="mailto:contact.krishna.apps@gmail.com">contact.krishna.apps@gmail.com</a>.
+                    <strong>Privacy Contact:</strong> Given the minimal scope of data processing in our App, we have not
+                    appointed a dedicated Data Protection Officer. For all privacy-related inquiries, please contact us
+                    at <a href="mailto:contact.krishna.apps@gmail.com">contact.krishna.apps@gmail.com</a>.
                 </div>
             </section>
 
             <!-- SECTION 11: CCPA -->
             <section>
-                <h2>11. Your Rights Under CCPA (California Residents)</h2>
+                <h2>11. Your Rights Under CCPA / CPRA (California Residents)</h2>
                 <p>If you are a California resident, the <strong>California Consumer Privacy Act (CCPA)</strong> and the
                     <strong>California Privacy Rights Act (CPRA)</strong> grant you specific rights regarding your
                     personal information.
@@ -737,101 +745,81 @@
 
                 <h3>Your CCPA/CPRA Rights</h3>
                 <ul>
-                    <li><strong>Right to Know:</strong> You have the right to know what personal information is being
-                        collected about you and how it is used. We disclose this in Section 2 and Section 4 of this
-                        policy.</li>
-                    <li><strong>Right to Delete:</strong> You have the right to request deletion of personal
-                        information.
-                        Since we do not directly collect personal information, this right applies to data held by Google
-                        AdMob.</li>
-                    <li><strong>Right to Opt-Out of Sale/Sharing:</strong> We do <strong>not sell</strong> your personal
-                        information. The data collected by Google AdMob for ad serving does not constitute a "sale"
-                        under
-                        CCPA, but if you wish to opt out of personalized ads, follow the steps in Section 4.</li>
-                    <li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for
-                        exercising
-                        any of your CCPA rights.</li>
-                    <li><strong>Right to Correct:</strong> You have the right to request correction of inaccurate
-                        personal information.</li>
+                    <li><strong>Right to Know:</strong> Know what categories of technical/advertising data may be
+                        collected by third-party advertising SDKs as disclosed in Section 2C and Section 4.</li>
+                    <li><strong>Right to Delete:</strong> Request deletion of data held by Google AdMob via Google's
+                        privacy controls, or uninstall/clear app storage for all local files.</li>
+                    <li><strong>Right to Opt-Out of Sale/Sharing:</strong> We do <strong>not sell</strong> your
+                        personal information. Where third-party advertising may involve cross-context behavioral
+                        advertising ("sharing" under CPRA), you can opt out using Android's Advertising ID controls in
+                        Section 4.</li>
+                    <li><strong>Right to Non-Discrimination:</strong> We will never discriminate against you for
+                        exercising privacy rights.</li>
                     <li><strong>Right to Limit Use of Sensitive Information:</strong> We do not collect or process
-                        sensitive personal information as defined by the CCPA.</li>
+                        sensitive personal information as defined by CCPA/CPRA.</li>
                 </ul>
 
-                <h3>"Do Not Sell or Share My Personal Information"</h3>
-                <p>We do <strong>not sell</strong> your personal information as defined by the CCPA/CPRA. The
-                    information
-                    processed by Google AdMob for advertising purposes is handled under Google's terms and is not
-                    considered a "sale" by our App. However, you may opt out of personalized advertising at any time
-                    through your device settings as described in Section 4.</p>
-
-                <p>To exercise any CCPA/CPRA rights, please contact us at <a
+                <p>To exercise any CCPA/CPRA rights or ask questions, contact us at <a
                         href="mailto:contact.krishna.apps@gmail.com">contact.krishna.apps@gmail.com</a>.</p>
             </section>
 
             <!-- SECTION 12: International Data Protection -->
             <section>
                 <h2>12. International Data Protection Laws</h2>
-                <p>In addition to GDPR and CCPA, we are committed to compliance with data protection laws in other
+                <p>In addition to GDPR and CCPA/CPRA, we are committed to compliance with data protection laws in other
                     jurisdictions:</p>
 
                 <h3>Brazil — LGPD (Lei Geral de Proteção de Dados)</h3>
-                <p>If you are a resident of Brazil, you have rights similar to GDPR regarding your personal data,
-                    including the right to access, correction, deletion, and data portability. For requests under LGPD,
-                    contact us at the email address in Section 15.</p>
+                <p>Brazilian residents have rights regarding personal data processed through third-party ad SDKs,
+                    including access, correction, deletion, and consent revocation. Contact us at the email address in
+                    Section 15 for assistance.</p>
 
                 <h3>United Kingdom — UK GDPR</h3>
-                <p>Post-Brexit, the UK has adopted its own version of GDPR. UK residents have equivalent rights as
-                    described in Section 10 (GDPR). The same mechanisms for exercising your rights apply.</p>
+                <p>UK residents have equivalent rights to those described in Section 10, including reopening consent
+                    choices under <strong>Settings → Ad Privacy Options</strong> in the App.</p>
 
                 <h3>Canada — PIPEDA</h3>
-                <p>Canadian users have the right to access their personal information, request corrections, and withdraw
-                    consent. Since we do not directly collect personal data, these rights apply to data processed by
-                    Google. Contact us for assistance.</p>
+                <p>Canadian users may access, question, or withdraw consent regarding advertising identifiers via the
+                    controls in Section 4 or by contacting us.</p>
 
                 <h3>India — DPDP Act (Digital Personal Data Protection Act, 2023)</h3>
-                <p>If you are a resident of India, you have rights under the DPDP Act including the right to access,
-                    correction, erasure, and grievance redressal. For any requests, contact us at the email in Section
-                    15.</p>
+                <p>Residents of India have rights under the DPDP Act including access, correction, erasure, consent
+                    withdrawal, and grievance redressal. Contact our grievance/privacy email in Section 15.</p>
 
                 <h3>Australia — Privacy Act 1988</h3>
-                <p>Australian users have the right to access their personal information and request corrections under
-                    the
-                    Australian Privacy Principles (APPs). Contact us for assistance with any privacy-related requests.
-                </p>
+                <p>Australian users may inquire about or seek correction of personal information under the Australian
+                    Privacy Principles (APPs) by contacting us below.</p>
             </section>
 
             <!-- SECTION 13: Children's Privacy -->
             <section>
-                <h2>13. Children's Privacy (COPPA & International Compliance)</h2>
-                <p>Our App is a general-purpose productivity tool designed for all users. We take children's privacy
-                    seriously and comply with:</p>
+                <h2>13. Children's Privacy (COPPA &amp; International Compliance)</h2>
+                <p>Our App is a general-purpose productivity utility <strong>not directed at children under 13</strong>
+                    (or under the applicable age of digital consent in your jurisdiction, such as 16 in certain EEA
+                    member states).</p>
                 <ul>
-                    <li><strong>COPPA (USA):</strong> Children's Online Privacy Protection Act — We do not knowingly
-                        collect personal information from children under 13.</li>
-                    <li><strong>GDPR-K (EU):</strong> Under GDPR, processing of personal data of children below 16 (or
-                        the applicable national threshold) requires parental consent.</li>
-                    <li><strong>Age-Appropriate Design Code (UK):</strong> We follow best practices for
-                        privacy-protective design.</li>
+                    <li><strong>COPPA (USA):</strong> We do not knowingly collect personal information from children
+                        under 13.</li>
+                    <li><strong>GDPR-K (EU) &amp; UK Age-Appropriate Design:</strong> We do not knowingly profile or
+                        market personalized ads to children below the applicable age of digital consent.</li>
                 </ul>
-                <p>Since this App does not directly collect, store, or transmit personal data, compliance with
-                    children's
-                    privacy laws is inherently satisfied for our direct operations. Google AdMob is configured to comply
-                    with applicable children's privacy regulations. If you believe that a child under 13 has provided
-                    personal information through the ad service, please contact us immediately.</p>
+                <p>Because the App does not maintain user accounts or collect documents, we do not knowingly store
+                    children's data. If you are a parent or guardian and believe a child has provided personal
+                    information through an integrated third-party service, please contact us immediately at <a
+                        href="mailto:contact.krishna.apps@gmail.com">contact.krishna.apps@gmail.com</a>.</p>
             </section>
 
             <!-- SECTION 14: Changes to Policy -->
             <section>
                 <h2>14. Changes to This Policy</h2>
-                <p>We may update our Privacy Policy from time to time. When we make material changes, we will:</p>
+                <p>We may update this Privacy Policy from time to time. When we make changes, we will:</p>
                 <ul>
-                    <li>Post the updated Privacy Policy on this page.</li>
+                    <li>Post the updated Privacy Policy at this URL.</li>
                     <li>Update the "Last Revised" date at the top of this policy.</li>
-                    <li>For significant changes, we may notify users through an in-app notice or the app store listing.
+                    <li>Where appropriate for material changes, provide notice in the App or Play Store release notes.
                     </li>
                 </ul>
-                <p>Your continued use of the App after modifications constitutes your acceptance of the updated policy.
-                    We encourage you to review this Privacy Policy periodically.</p>
+                <p>Your continued use of the App after updates constitutes acknowledgment of the revised policy.</p>
             </section>
 
             <!-- SECTION 15: Contact Us -->
@@ -850,7 +838,7 @@
             </section>
 
             <div class="footer">
-                &copy; 2026 DevPDF - PDF Scanner & Editor. All rights reserved.
+                &copy; 2026 DevPDF - PDF Scanner &amp; Editor. All rights reserved.
             </div>
         </div>
     </div>
